@@ -1,6 +1,8 @@
 # Smart Home Automation (Arduino)
 
-An **Arduino UNO**-based smart home automation system, **fully assembled and soldered on a Zero PCB (perfboard)** for a compact, sturdy, and reliable hardware build. Developed and tested using **Arduino IDE** and **Wokwi Simulator**.
+A **group college project** built with **Arduino UNO**, **fully assembled and soldered on a Zero PCB (perfboard)** for a compact, sturdy, and reliable hardware build. Developed and tested using **Arduino IDE** and **Wokwi Simulator**.
+
+**Team Members**: Giritharan R, Nishanth R, Gokul S, Keerthi JP
 
 ![Smart Home Automation Hardware](image.png)
 
